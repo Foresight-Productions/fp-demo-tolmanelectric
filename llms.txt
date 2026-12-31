@@ -1,0 +1,53 @@
+# Tolman Electric, Inc.
+
+> Industrial, commercial and residential electrician in Grandview, WA, serving all Eastern Washington. Free estimates, and emergency service by phone. 509-830-1164.
+
+This is a design preview made by Foresight Productions, not the official website. Official website: https://www.tolmanelectricincwa.com/
+
+## Contact
+
+- Phone: 509-830-1164
+- Email: Info@tolmanelectricincwa.com
+- Area served: Grandview, Eastern Washington
+- In business since: 2005
+- Jason Tolman, Main contact
+
+## Services
+
+- [Industrial electrical](https://foresight-productions.github.io/fp-demo-tolmanelectric/industrial/): Fruit processing plants, hop kilns, cities and ports, PLC work and motor controls.
+- [Commercial electrical](https://foresight-productions.github.io/fp-demo-tolmanelectric/commercial/): Wineries, restaurants, schools, apartments, tenant improvements and lighting upgrades.
+- [Residential electrical](https://foresight-productions.github.io/fp-demo-tolmanelectric/residential/): Outlets, panels, remodels, ceiling fans, hot tub and RV hook-ups and inspections.
+- [Troubleshooting](https://foresight-productions.github.io/fp-demo-tolmanelectric/troubleshooting/): An electrician comes out to find the problem and fix it.
+- [Pumps, generators and solar](https://foresight-productions.github.io/fp-demo-tolmanelectric/pumps-and-generators/): Pump services, generator service and repair, agriculture and solar services.
+
+## Pages
+
+- [Tolman Electric, Inc. | Electrician in Grandview, WA](https://foresight-productions.github.io/fp-demo-tolmanelectric/): Industrial, commercial and residential electrician in Grandview, WA, serving all Eastern Washington. Free estimates, and emergency service by phone. 509-830-1164.
+- [About Tolman Electric, Inc. | Family-Owned in Grandview, WA](https://foresight-productions.github.io/fp-demo-tolmanelectric/about/): Family-owned electrical contractor in Grandview, WA, founded in 2005. Office hours, three phone numbers and what customers say about Tolman Electric.
+- [Commercial Electrician in Grandview, WA | Tolman Electric, Inc.](https://foresight-productions.github.io/fp-demo-tolmanelectric/commercial/): Commercial electrical work for wineries, restaurants, schools, apartments and government buildings: tenant improvements, lighting and new wiring.
+- [Industrial Electrician in Grandview, WA | Tolman Electric, Inc.](https://foresight-productions.github.io/fp-demo-tolmanelectric/industrial/): Industrial electrical work for fruit processing plants, hop kilns, cities and ports: PLC work, motor controls, pumps and maintenance. Grandview, WA.
+- [Pumps, Generators and Solar in Grandview, WA | Tolman Electric, Inc.](https://foresight-productions.github.io/fp-demo-tolmanelectric/pumps-and-generators/): Pump services, generator service and repair, agricultural wiring and solar services from Tolman Electric, Inc. in Grandview, WA.
+- [Residential Electrician in Grandview, WA | Tolman Electric, Inc.](https://foresight-productions.github.io/fp-demo-tolmanelectric/residential/): House wiring in Grandview, WA: panels, outlets, remodels, ceiling fans, hot tub and RV hook-ups, and home electrical inspections. Free estimates.
+- [Electrical Troubleshooting in Grandview, WA | Tolman Electric, Inc.](https://foresight-productions.github.io/fp-demo-tolmanelectric/troubleshooting/): Breaker keeps tripping, dead outlet, warm panel? What to check safely and when to stop, from Tolman Electric in Grandview, WA.
+
+## Questions people ask
+
+### Do you work on homes, or only big jobs?
+
+Both. We work in homes, businesses and plants, from large projects to simple GFCI outlets in your kitchen or bathroom.
+
+### What if something goes wrong on a Friday?
+
+The office is closed Friday through Sunday, but emergency service is available by phone. Call the on call phone at 509-831-2808.
+
+### How far do you travel?
+
+We are in Grandview and serve all Eastern Washington, with our roots in the Yakima Valley and the Mid-Columbia Region.
+
+### Is the estimate free?
+
+Yes. Call Jason at 509-830-1164 for a free estimate.
+
+### Can you find a problem before it quits?
+
+Often, yes. We offer thermal imaging, which shows heat you cannot see, along with home electrical inspections and service and maintenance.
